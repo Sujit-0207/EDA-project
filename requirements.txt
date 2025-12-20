@@ -1,5 +1,9 @@
 matplotlib
-flask
 streamlit
 pandas
 seaborn
+google-genai
+plotly
+python-dotenv
+numpy
+tabulate
